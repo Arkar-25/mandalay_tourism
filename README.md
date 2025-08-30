@@ -1,0 +1,1 @@
+# mandalay_tourism
